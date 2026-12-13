@@ -83,8 +83,8 @@ These are local classroom demo credentials. Do not deploy or publish them unchan
 
 - `HMRS_Test_Evidence.pdf` in the repository root contains the five required test cases, the current unit-test output, and the team's documented phase roles.
 - The current automated suite has four passing unit tests covering request validation, owner-only edits of pending requests, technician status transitions, and service validation.
-- The PDF marks login, search, and database-backed CRUD/report checks as unverified until they are run against MySQL. Do not report those cases as passed without that evidence.
-- The repository root includes the project source folders and `hmrs-mvp.zip` as a downloadable copy. `.env` and `node_modules` are excluded.
+- The team reports that all five required scenarios (TC-01 through TC-05) were manually run successfully in the local environment. The PDF includes the unit-test output and the manual test checklist.
+- The repository root includes `hmrs-mvp.zip` as a downloadable copy containing the project folders and source files. `.env` and `node_modules` are excluded.
 
 ## Notes before submission
 
@@ -92,3 +92,4 @@ These are local classroom demo credentials. Do not deploy or publish them unchan
 - This is a course MVP. The default Express session store is in-memory; replace it before a real deployment. Configure a long random `SESSION_SECRET`, HTTPS, and production-grade session storage for deployment.
 - Keep `.env` private. Add the instructor `dromali123-lang` as a GitHub collaborator if the team's repository is private, and submit the repository link plus test evidence PDF on Moodle.
 - Commit work under each member's own account and record each member's actual contribution; do not fabricate contribution history.
+
