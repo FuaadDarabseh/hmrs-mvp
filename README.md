@@ -79,6 +79,13 @@ These are local classroom demo credentials. Do not deploy or publish them unchan
 | PATCH | `/api/requests/:id` | Role-specific | Edit/cancel, advance status, or assign |
 | GET | `/api/reports` | Admin | Request counts grouped by status |
 
+## Stage 3 evidence
+
+- `HMRS_Test_Evidence.pdf` in the repository root contains the five required test cases, the current unit-test output, and the team's documented phase roles.
+- The current automated suite has four passing unit tests covering request validation, owner-only edits of pending requests, technician status transitions, and service validation.
+- The PDF marks login, search, and database-backed CRUD/report checks as unverified until they are run against MySQL. Do not report those cases as passed without that evidence.
+- The repository root includes the project source folders and `hmrs-mvp.zip` as a downloadable copy. `.env` and `node_modules` are excluded.
+
 ## Notes before submission
 
 - Keep the code within the approved CRUD scope; the request status changes and technician assignment are simple updates needed by the request workflow.
