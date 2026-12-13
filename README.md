@@ -76,7 +76,8 @@ These are local classroom demo credentials. Do not deploy or publish them unchan
 | POST / PUT / DELETE | `/api/services` | Admin | Create, update, delete/deactivate service |
 | GET | `/api/requests` | Signed in | List own, assigned, or all requests by role |
 | POST | `/api/requests` | Homeowner | Submit a request |
-| PATCH | `/api/requests/:id` | Role-specific | Edit/cancel, advance status, or assign |`r`n| GET | `/api/reports` | Admin | Request counts grouped by status |
+| PATCH | `/api/requests/:id` | Role-specific | Edit/cancel, advance status, or assign |
+| GET | `/api/reports` | Admin | Request counts grouped by status |
 
 ## Notes before submission
 
