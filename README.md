@@ -87,7 +87,7 @@ These are local classroom demo credentials. Do not deploy or publish them unchan
 - The repository root includes `hmrs-mvp.zip` as a downloadable copy containing the project folders and source files. `.env` and `node_modules` are excluded.
 
 
-*******************NEW******************
+##NEW
 
 
 # Home Maintenance Request System (HMRS) - MVP
